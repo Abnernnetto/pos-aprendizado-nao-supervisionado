@@ -208,4 +208,4 @@ O notebook apresenta:
 ### 1. Clone o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone git@github.com:Abnernnetto/pos-aprendizado-nao-supervisionado.git
