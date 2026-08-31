@@ -207,5 +207,38 @@ O notebook apresenta:
 
 ### 1. Clone o repositório
 
-```bash
 git clone git@github.com:Abnernnetto/pos-aprendizado-nao-supervisionado.git
+
+### 2. Acesse a pasta do projeto
+
+cd pos-aprendizado-nao-supervisionado
+
+### 3. Crie o ambiente virtual
+
+python -m venv .venv
+
+### 4. Crie o ambiente virtual
+macOS/Linux
+
+source .venv/bin/activate
+
+Windows
+
+.venv\Scripts\activate
+
+### 5. Instale as dependências
+
+pip install -r requirements.txt
+
+### 6. Execute o notebook
+
+segmento_clientes.ipynb
+
+Estrutura do projeto
+
+pos-aprendizado-nao-supervisionado/
+│
+├── .gitignore
+├── README.md
+├── requirements.txt
+└── segmento_clientes.ipynb
